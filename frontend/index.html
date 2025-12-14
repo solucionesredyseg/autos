@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Registro de Autos</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<h1>Registro de Autos</h1>
+<form id="formAuto">
+  <input type="text" id="marca" placeholder="Marca" required />
+  <input type="text" id="modelo" placeholder="Modelo" required />
+  <input type="text" id="año" placeholder="Año" required />
+  <input type="text" id="placas" placeholder="Placas" required />
+  <button type="submit">Guardar</button>
+</form>
+<table>
+  <thead>
+    <tr>
+    <th>Marca</th>
+    <th>Modelo</th>
+    <th>Año</th>
+    <th>Placas</th>
+    <th>Acciones</th>
+  </tr>
+</thead>
+<tbody id="tablaAutos"></tbody>
+</table>
+<script src="app.js"></script>
+</body>
+</html>
